@@ -1,0 +1,44 @@
+@import "./var";
+
+body {
+  font-family: $font-body;
+  background-color: $clr-dark;
+  margin: 2rem;
+}
+
+svg {
+  display: block;
+  overflow: visible;
+}
+
+header {
+  display: flex;
+  justify-content: center;
+  h1 {
+    text-align: center;
+    color: $clr-red;
+    margin: 1rem 0;
+  }
+  .logoLetter {
+    transform-box: fill-box;
+    transform-origin: center;
+  }
+}
+
+.heroSection {
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: center;
+  margin-top: 2rem;
+  h2 {
+    margin: 0;
+    text-align: center;
+    color: $clr-yellow;
+  }
+
+  .artemisia-logo {
+    width: min(85vw, 35rem);
+    height: auto;
+  }
+}
