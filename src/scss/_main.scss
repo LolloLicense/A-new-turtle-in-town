@@ -1,8 +1,8 @@
-@import "./var";
+@use "./var";
 
 body {
-  font-family: $font-body;
-  background-color: $clr-dark;
+  font-family: var.$font-body;
+  background-color: var.$clr-dark;
   margin: 2rem;
 }
 
@@ -14,14 +14,20 @@ svg {
 header {
   display: flex;
   justify-content: center;
+  padding-top: 2rem;
   h1 {
     text-align: center;
-    color: $clr-red;
-    margin: 1rem 0;
+    color: var.$clr-red;
+    margin: 2rem 0;
   }
   .logoLetter {
     transform-box: fill-box;
     transform-origin: center;
+    will-change: transform, opacity;
+  }
+  .turtlesLogo {
+    transform-origin: center center;
+    will-change: transform;
   }
 }
 
@@ -30,15 +36,59 @@ header {
   flex-direction: column;
   justify-content: center;
   align-items: center;
-  margin-top: 2rem;
+  margin-top: 3rem;
   h2 {
-    margin: 0;
+    margin: 0 0 2rem 0;
     text-align: center;
-    color: $clr-yellow;
+    color: var.$clr-yellow;
+  }
+  h3 {
+    color: var.$clr-yellow;
+    margin: rem 0 0;
   }
 
-  .artemisia-logo {
+  .imgReveal {
+    width: 100%;
+    height: auto;
+    display: block;
+  }
+
+  .artemisiaLogo {
     width: min(85vw, 35rem);
     height: auto;
+    overflow: visible;
+  }
+  .artemisiaLetter {
+    transform-box: fill-box;
+    transform-origin: center;
+    will-change: transform, opacity;
+  }
+}
+
+.featuresSection {
+  margin-top: 2rem;
+  justify-self: center;
+  .ratingItemTitle {
+    font-size: var.$fs-h5;
+    font-weight: 700;
+    text-transform: uppercase;
+    margin: 0;
+    color: var.$clr-green;
+    font-family: Verdana, Geneva, Tahoma, sans-serif;
+  }
+  .featuresRatings {
+    display: grid;
+    gap: 1rem;
+  }
+
+  .ratingItem {
+    display: flex;
+    align-items: center;
+    gap: 2rem;
+    .ratingItemLabel {
+      display: flex;
+      align-items: center;
+      gap: 1rem;
+    }
   }
 }
