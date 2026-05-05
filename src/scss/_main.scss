@@ -66,29 +66,71 @@ header {
 }
 
 .featuresSection {
-  margin-top: 2rem;
+  margin-top: 1rem;
   justify-self: center;
+  font-family: Verdana, Geneva, Tahoma, sans-serif;
+  font-size: var.$fs-h5;
+  font-weight: 700;
+  text-transform: uppercase;
+  color: var.$clr-green;
+
   .ratingItemTitle {
-    font-size: var.$fs-h5;
-    font-weight: 700;
-    text-transform: uppercase;
     margin: 0;
-    color: var.$clr-green;
-    font-family: Verdana, Geneva, Tahoma, sans-serif;
   }
   .featuresRatings {
     display: grid;
-    gap: 1rem;
+    width: min(100%, 50rem);
+    gap: 0rem;
   }
 
   .ratingItem {
-    display: flex;
+    display: grid;
+    grid-template-columns: 15rem 1fr 4rem;
     align-items: center;
-    gap: 2rem;
+    column-gap: 1.5rem;
+    padding-block: 1rem;
+    border-top: 1px solid var.$clr-green;
+
+    &:last-child {
+      border-bottom: 1px solid var.$clr-green;
+    }
     .ratingItemLabel {
       display: flex;
       align-items: center;
       gap: 1rem;
+      min-width: 0;
     }
+    .ratingItemIcon {
+      width: 2rem;
+      display: grid;
+      place-items: center;
+      flex-shrink: 0;
+
+      svg {
+        width: 100%;
+        height: auto;
+        display: block;
+      }
+    }
+
+    .ratingItemBar {
+      display: inline-block;
+      width: 1.5rem;
+      height: 2rem;
+      border: 2px solid var.$clr-yellow;
+      background-color: transparent;
+    }
+
+    .ratingItemBar.is-filled {
+      background-color: var.$clr-yellow;
+    }
+  }
+  .ratingItemValue {
+    margin: 0;
+    justify-self: end;
+    font-size: clamp(1.2rem, 2vw, 1.6rem);
+    font-weight: 800;
+    color: var.$clr-yellow;
+    font-variant-numeric: tabular-nums;
   }
 }
