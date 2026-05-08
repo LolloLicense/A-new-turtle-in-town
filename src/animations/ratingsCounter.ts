@@ -25,7 +25,7 @@ export function animateRatingsOnScroll(): void {
 
 	function animateNumber(numberElement: HTMLElement, targetValue: number): void {
 		let currentValue = 0;
-		const duration = 800;
+		const duration = 900;
 		const startTime = performance.now();
 
 		function updateNumber(currentTime: number): void {
@@ -85,7 +85,7 @@ export function animateRatingsOnScroll(): void {
 			});
 		},
 		{
-			threshold: 0.45,
+			threshold: 0.65,
 		},
 	);
 
