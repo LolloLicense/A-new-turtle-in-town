@@ -1,0 +1,22 @@
+@use "./var";
+
+//----- Header -----//
+
+header {
+  display: flex;
+  justify-content: center;
+  h1 {
+    text-align: center;
+    color: var.$clr-red;
+    margin: 5rem 0;
+  }
+  .logoLetter {
+    transform-box: fill-box;
+    transform-origin: center;
+    will-change: transform, opacity;
+  }
+  .turtlesLogo {
+    transform-origin: center center;
+    will-change: transform;
+  }
+}
