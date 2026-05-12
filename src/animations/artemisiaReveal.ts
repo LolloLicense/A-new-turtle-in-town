@@ -7,7 +7,16 @@ export function animateImageRevealOnScroll(): void {
     return;
   }
 
+  let heartbeatTimeline: gsap.core.Timeline | null = null;
+
   function resetImage(): void {
+    if (heartbeatTimeline) {
+      heartbeatTimeline.kill();
+      heartbeatTimeline = null;
+    }
+
+    gsap.killTweensOf(image);
+
     gsap.set(image, {
       scale: 0.1,
       y: 32,
@@ -15,7 +24,41 @@ export function animateImageRevealOnScroll(): void {
     });
   }
 
+  function startHeartbeat(): void {
+    heartbeatTimeline = gsap.timeline({
+      repeat: -1,
+      repeatDelay: 1.2,
+    });
+
+    heartbeatTimeline
+      .to(image, {
+        scale: 1.06,
+        duration: 0.12,
+        ease: "power2.out",
+      })
+      .to(image, {
+        scale: 1,
+        duration: 0.14,
+        ease: "power2.in",
+      })
+      .to(image, {
+        scale: 1.035,
+        duration: 0.1,
+        ease: "power2.out",
+      })
+      .to(image, {
+        scale: 1,
+        duration: 0.16,
+        ease: "power2.in",
+      });
+  }
+
   function revealImage(): void {
+    if (heartbeatTimeline) {
+      heartbeatTimeline.kill();
+      heartbeatTimeline = null;
+    }
+
     gsap.killTweensOf(image);
 
     gsap.to(image, {
@@ -23,6 +66,7 @@ export function animateImageRevealOnScroll(): void {
       y: 0,
       duration: 0.9,
       ease: "steps(6)",
+      onComplete: startHeartbeat,
     });
   }
 
