@@ -14,7 +14,7 @@ export function animateArtemisiaLogoOnScroll(): void {
       y: 24,
       scale: 0.85,
       filter: "blur(6px)",
-      fill: "#fb0f0f", 
+      fill: "#fb0f0f",
       transformOrigin: "center",
     });
   }

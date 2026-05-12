@@ -1,10 +1,9 @@
-import './style.scss'
-import { animateTurtlesLogo } from './animations/turtlesLogo';
+import "./style.scss";
 import { animateArtemisiaLogoOnScroll } from "./animations/artemisia";
-import { animateImageRevealOnScroll } from './animations/artemisiaReveal';
-import { animateRatingsOnScroll } from './animations/ratingsCounter';
-import { initCustomCursor } from './animations/customCursor';
-
+import { animateImageRevealOnScroll } from "./animations/artemisiaReveal";
+import { initCustomCursor } from "./animations/customCursor";
+import { animateRatingsOnScroll } from "./animations/ratingsCounter";
+import { animateTurtlesLogo } from "./animations/turtlesLogo";
 
 initCustomCursor();
 animateTurtlesLogo();
