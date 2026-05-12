@@ -32,10 +32,7 @@
   button,
   input,
   textarea,
-  select,
-  svg,
-  img,
-  [role="button"] {
+  select [role="button"] {
     cursor: none !important;
   }
 }

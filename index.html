@@ -395,16 +395,326 @@
         </div>
       </section>
       <!-- Map -->
-
       <section class="mapSection">
         <h3>Turtle territory</h3>
-        <p>sewer system map</p>
-        <img
-          src="./src/assets/images/tunnelMap.jpg"
-          alt="Turtles map of New York Sewer sytem"
-          width="1440"
-          height="1272"
-        />
+        <p>Explore sewer hotspots, secret exits and underground hideouts.</p>
+
+        <div class="mapWrapper">
+          <svg
+            class="sewerMap"
+            viewBox="0 0 1440 1272"
+            role="img"
+            aria-labelledby="sewerMapTitle sewerMapDesc"
+          >
+            <title id="sewerMapTitle">Turtle Territory sewer map</title>
+            <desc id="sewerMapDesc">
+              A stylized map of the New York sewer system with interactive
+              turtle-related locations.
+            </desc>
+
+            <defs>
+              <symbol id="iconMapArrow" viewBox="0 0 35 42">
+                <path
+                  d="M0 12.5L0 23.75L17.5 11.25L35 23.75V12.5L17.5 0L0 12.5Z"
+                />
+                <path
+                  d="M0 30L0 41.25L17.5 28.75L35 41.25V30L17.5 17.5L0 30Z"
+                />
+              </symbol>
+            </defs>
+
+            <image
+              href="/src/assets/images/tunnelMap.jpg"
+              x="0"
+              y="0"
+              width="1440"
+              height="1272"
+              preserveAspectRatio="xMidYMid meet"
+            />
+
+            <!-- Marker 1 Riverside Park exit -->
+            <g
+              class="mapMarker mapMarker--arrow"
+              tabindex="0"
+              role="button"
+              aria-label="Riverside Park exit"
+              data-title="Riverside Park exit"
+              data-text="EXIT riverside park"
+              transform="translate(217 140)"
+            >
+              <circle
+                class="mapMarkerHitbox"
+                r="34"
+                fill="transparent"
+                fill="transparent"
+              ></circle>
+              <use
+                class="mapMarkerIcon"
+                href="#iconMapArrow"
+                x="-17.5"
+                y="-11"
+                width="35"
+                height="42"
+              />
+            </g>
+            <!-- Marker 2 Time square exit -->
+            <g
+              class="mapMarker mapMarker--arrow"
+              tabindex="0"
+              role="button"
+              aria-label="Time square exit"
+              data-title="Time square exit"
+              data-text="EXIT Time square"
+              transform="translate(687 140)"
+            >
+              <circle
+                class="mapMarkerHitbox"
+                r="34"
+                fill="transparent"
+              ></circle>
+              <use
+                class="mapMarkerIcon"
+                href="#iconMapArrow"
+                x="-17.5"
+                y="-11"
+                width="35"
+                height="42"
+              />
+            </g>
+            <!-- Marker 3 Union square exit -->
+            <g
+              class="mapMarker mapMarker--arrow"
+              tabindex="0"
+              role="button"
+              aria-label="Union square exit"
+              data-title="Union square exit"
+              data-text="EXIT Union square"
+              transform="translate(1098 140)"
+            >
+              <circle
+                class="mapMarkerHitbox"
+                r="34"
+                fill="transparent"
+              ></circle>
+              <use
+                class="mapMarkerIcon"
+                href="#iconMapArrow"
+                x="-17.5"
+                y="-11"
+                width="35"
+                height="42"
+              />
+            </g>
+            <!-- Marker 4 Hudson River exit -->
+            <g
+              class="mapMarker mapMarker--arrow"
+              tabindex="0"
+              role="button"
+              aria-label="Hudson River exit"
+              data-title="Hudson River exit"
+              data-text="EXIT Hudson River"
+              transform="translate(158 700)"
+            >
+              <circle
+                class="mapMarkerHitbox"
+                r="34"
+                fill="transparent"
+              ></circle>
+              <use
+                class="mapMarkerIcon"
+                href="#iconMapArrow"
+                x="-17.5"
+                y="-11"
+                width="35"
+                height="42"
+                transform="rotate(-90)"
+              />
+            </g>
+            <!-- Marker 5 Williamsburg Bridge exit -->
+            <g
+              class="mapMarker mapMarker--arrow"
+              tabindex="0"
+              role="button"
+              aria-label="Williamsburg Bridge exit"
+              data-title="Williamsburg Bridge exit"
+              data-text="EXIT Williamsburg Bridge"
+              transform="translate(1370 702)"
+            >
+              <circle
+                class="mapMarkerHitbox"
+                r="34"
+                fill="transparent"
+              ></circle>
+              <use
+                class="mapMarkerIcon"
+                href="#iconMapArrow"
+                x="-17.5"
+                y="-11"
+                width="35"
+                height="42"
+                transform="rotate(90)"
+              />
+            </g>
+            <!-- Marker 6 Jamaica Bay exit -->
+            <g
+              class="mapMarker mapMarker--arrow"
+              tabindex="0"
+              role="button"
+              aria-label="Jamaica Bay exit"
+              data-title="Jamaica Bay exit"
+              data-text="EXIT Jamaica Bay"
+              transform="translate(1190 1035)"
+            >
+              <circle
+                class="mapMarkerHitbox"
+                r="34"
+                fill="transparent"
+              ></circle>
+              <use
+                class="mapMarkerIcon"
+                href="#iconMapArrow"
+                x="-17.5"
+                y="-11"
+                width="35"
+                height="42"
+                transform="rotate(180)"
+              />
+            </g>
+            <!-- Marker Turtle lair -->
+            <g
+              class="mapMarker mapMarker--lair"
+              tabindex="0"
+              role="button"
+              aria-label="Turtle lair"
+              data-title="Turtle Lair"
+              data-text="Home base beneath the city."
+              transform="translate(772 517)"
+            >
+              <circle
+                class="mapMarkerHitbox"
+                r="70"
+                fill="transparent"
+              ></circle>
+
+              <circle
+                class="mapMarkerCircle"
+                cx="0"
+                cy="0"
+                r="61.5"
+                fill="none"
+                stroke="#66B926"
+                stroke-width="3"
+              />
+            </g>
+            <!-- Yellow Marker Mouser Patrol -->
+            <g
+              class="mapMarker mapMarker--secondary"
+              tabindex="0"
+              role="button"
+              aria-label="Mouser patrol"
+              data-title="Mouser patrol"
+              data-text="MOUSER PATROL"
+              transform="translate(1362 483)"
+            >
+              <circle
+                class="mapMarkerHitbox"
+                r="32"
+                fill="transparent"
+              ></circle>
+
+              <circle
+                class="mapMarkerCircle"
+                cx="0"
+                cy="0"
+                r="22.5"
+                fill="none"
+                stroke="#ffbf00"
+                stroke-width="3"
+              />
+            </g>
+            <!-- Yellow Marker Canal Street flood tunnel -->
+            <g
+              class="mapMarker mapMarker--secondary"
+              tabindex="0"
+              role="button"
+              aria-label="Canal Street flood tunnel"
+              data-title="Canal Street flood tunnel"
+              data-text="Canal Street flood tunnel"
+              transform="translate(970 571)"
+            >
+              <circle
+                class="mapMarkerHitbox"
+                r="32"
+                fill="transparent"
+              ></circle>
+
+              <circle
+                class="mapMarkerCircle"
+                cx="0"
+                cy="0"
+                r="22.5"
+                fill="none"
+                stroke="#ffbf00"
+                stroke-width="3"
+              />
+            </g>
+            <!-- Yellow Marker Splinter Route tunnel -->
+            <g
+              class="mapMarker mapMarker--secondary"
+              tabindex="0"
+              role="button"
+              aria-label="Splinter Route tunnel"
+              data-title="Splinter Route"
+              data-text="Splinter Route"
+              transform="translate(580 761)"
+            >
+              <circle
+                class="mapMarkerHitbox"
+                r="32"
+                fill="transparent"
+              ></circle>
+
+              <circle
+                class="mapMarkerCircle"
+                cx="0"
+                cy="0"
+                r="22.5"
+                fill="none"
+                stroke="#ffbf00"
+                stroke-width="3"
+              />
+            </g>
+            <!-- Yellow Marker LEATHERHEAD LAIR PASSAGE -->
+            <g
+              class="mapMarker mapMarker--secondary"
+              tabindex="0"
+              role="button"
+              aria-label="LEATHERHEAD LAIR PASSAGE"
+              data-title="LEATHERHEAD LAIR PASSAGE"
+              data-text="LEATHERHEAD LAIR PASSAGE"
+              transform="translate(775 971)"
+            >
+              <circle
+                class="mapMarkerHitbox"
+                r="32"
+                fill="transparent"
+              ></circle>
+
+              <circle
+                class="mapMarkerCircle"
+                cx="0"
+                cy="0"
+                r="22.5"
+                fill="none"
+                stroke="#ffbf00"
+                stroke-width="3"
+              />
+            </g>
+          </svg>
+          <div class="mapTooltip" aria-live="polite">
+            <span class="mapTooltipText"></span>
+          </div>
+        </div>
       </section>
 
       <!-- Group photo -->

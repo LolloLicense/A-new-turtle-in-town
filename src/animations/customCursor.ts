@@ -13,7 +13,7 @@ export function initCustomCursor(): void {
   });
 
   const interactiveSelector =
-    "a, button, input, textarea, select, [role='button'], svg, img";
+    "a, button, input, textarea, select, [role='button']";
 
   document.addEventListener("mouseover", (event: MouseEvent) => {
     const target = event.target as Element | null;

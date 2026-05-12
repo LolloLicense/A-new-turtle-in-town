@@ -181,4 +181,55 @@
   h3 {
     text-align: center;
   }
+  p {
+    text-align: center;
+  }
+}
+
+.mapWrapper {
+  position: relative;
+  width: 100%;
+}
+
+.sewerMap {
+  width: 100%;
+  height: auto;
+  display: block;
+}
+
+.mapTooltip {
+  position: absolute;
+  left: 0;
+  top: 0;
+  z-index: 10;
+  pointer-events: none;
+  opacity: 0;
+
+  transform: translate(-50%, calc(-100% - 1rem));
+
+  border: 2px solid var.$clr-yellow;
+  background-color: rgba(4, 4, 12, 0.95);
+  color: var.$clr-yellow;
+  padding: 0.5rem 1rem;
+  min-width: 5.5rem;
+
+  text-align: center;
+  font-family: Verdana, Geneva, Tahoma, sans-serif;
+  font-size: 0.75rem;
+  font-weight: 800;
+  line-height: 1.1;
+  text-transform: uppercase;
+
+  transition: opacity 0.15s ease;
+}
+
+.mapTooltip.isVisible {
+  opacity: 1;
+}
+
+.mapTooltip.isVisible {
+  opacity: 1;
+}
+.mapMarkerIcon {
+  fill: var.$clr-yellow;
 }

@@ -1,0 +1,59 @@
+export function initSewerMap(): void {
+  const wrapper = document.querySelector<HTMLElement>(".mapWrapper");
+  const markers = document.querySelectorAll<SVGGElement>(".mapMarker");
+  const tooltip = document.querySelector<HTMLElement>(".mapTooltip");
+  const tooltipText = document.querySelector<HTMLElement>(".mapTooltipText");
+
+  if (wrapper === null || tooltip === null || tooltipText === null) {
+    return;
+  }
+
+  // These constants are now guaranteed to exist.
+  const mapWrapper = wrapper;
+  const mapTooltip = tooltip;
+  const mapTooltipText = tooltipText;
+
+  function showTooltip(marker: SVGGElement): void {
+    const markerBox = marker.getBoundingClientRect();
+    const wrapperBox = mapWrapper.getBoundingClientRect();
+
+    const markerCenterX = markerBox.left + markerBox.width / 2;
+    const markerTopY = markerBox.top;
+
+    const xPosition = markerCenterX - wrapperBox.left;
+    const yPosition = markerTopY - wrapperBox.top;
+
+    mapTooltipText.textContent = marker.dataset.text ?? "";
+
+    mapTooltip.style.left = `${xPosition}px`;
+    mapTooltip.style.top = `${yPosition}px`;
+
+    mapTooltip.classList.add("isVisible");
+  }
+
+  function hideTooltip(): void {
+    mapTooltip.classList.remove("isVisible");
+  }
+
+  markers.forEach((marker) => {
+    marker.addEventListener("mouseenter", () => {
+      showTooltip(marker);
+    });
+
+    marker.addEventListener("mouseleave", () => {
+      hideTooltip();
+    });
+
+    marker.addEventListener("focus", () => {
+      showTooltip(marker);
+    });
+
+    marker.addEventListener("blur", () => {
+      hideTooltip();
+    });
+
+    marker.addEventListener("click", () => {
+      showTooltip(marker);
+    });
+  });
+}
