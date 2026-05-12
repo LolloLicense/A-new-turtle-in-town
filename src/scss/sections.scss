@@ -170,6 +170,103 @@
     }
   }
 }
+
+// ---- Media querys ----- //
+@media (max-width: 860px) {
+  .featuresSection {
+    --label-col: 10rem;
+    --bars-col: 8.05rem;
+    --number-col: 4rem;
+    --bar-width: 0.7rem;
+    --bar-height: 1.15rem;
+    --bar-gap: 0.116rem;
+
+    width: min(100%, 25rem);
+
+    .featuresRatings {
+      padding: 0.75rem;
+    }
+
+    .ratingItem {
+      column-gap: 0.5rem;
+      padding-block: 0.75rem;
+    }
+
+    .ratingItemLabel {
+      gap: 0.5rem;
+    }
+
+    .ratingItemIcon {
+      width: 1.2rem;
+    }
+
+    .ratingItemBar {
+      border-width: 1px;
+    }
+
+    .ratingItemValue {
+      font-size: 1.1rem;
+    }
+  }
+}
+@media (max-width: 420px) {
+  .featuresSection {
+    width: min(100%, 22rem);
+    font-size: 1.15rem;
+
+    .featuresRatings {
+      padding: 1rem;
+    }
+
+    .ratingItem {
+      grid-template-columns: 1fr auto;
+      column-gap: 1rem;
+      padding-block: 0.75rem;
+    }
+
+    .ratingItemBars {
+      display: none;
+    }
+
+    .ratingItemLabel {
+      gap: 0.6rem;
+    }
+
+    .ratingItemIcon {
+      width: 1.25rem;
+    }
+
+    .ratingItemValue {
+      justify-self: end;
+      font-size: 1.15rem;
+    }
+
+    .featuresInfo {
+      margin-block: 1.5rem;
+
+      .featuresMove,
+      .featuresVibe {
+        grid-template-columns: 3.5rem 1fr;
+        padding: 1rem;
+
+        svg {
+          width: 3rem;
+        }
+      }
+
+      .featuresInfoText {
+        h5 {
+          font-size: 0.8rem;
+        }
+
+        p {
+          font-size: 1.05rem;
+        }
+      }
+    }
+  }
+}
+
 //----- Map & group section -----//
 
 .mapSection,

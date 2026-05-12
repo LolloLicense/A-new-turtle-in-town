@@ -31,42 +31,6 @@ img {
   body {
     margin: 1rem;
   }
-
-  .featuresSection {
-    --label-col: 10rem;
-    --bars-col: 8.05rem;
-    --number-col: 4rem;
-    --bar-width: 0.7rem;
-    --bar-height: 1.15rem;
-    --bar-gap: 0.116rem;
-
-    width: min(100%, 25rem);
-
-    .featuresRatings {
-      padding: 0.75rem;
-    }
-
-    .ratingItem {
-      column-gap: 0.5rem;
-      padding-block: 0.75rem;
-    }
-
-    .ratingItemLabel {
-      gap: 0.5rem;
-    }
-
-    .ratingItemIcon {
-      width: 1.2rem;
-    }
-
-    .ratingItemBar {
-      border-width: 1px;
-    }
-
-    .ratingItemValue {
-      font-size: 1.1rem;
-    }
-  }
 }
 
 @media (max-width: 420px) {
@@ -77,37 +41,6 @@ img {
   .heroSection {
     h2 {
       margin: 0 0 0.5rem 0;
-    }
-  }
-
-  .featuresSection {
-    width: min(100%, 22rem);
-
-    .featuresRatings {
-      padding: 1rem;
-    }
-
-    .ratingItem {
-      grid-template-columns: 1fr auto;
-      column-gap: 1rem;
-      padding-block: 0.75rem;
-    }
-
-    .ratingItemBars {
-      display: none;
-    }
-
-    .ratingItemLabel {
-      gap: 0.6rem;
-    }
-
-    .ratingItemIcon {
-      width: 1.25rem;
-    }
-
-    .ratingItemValue {
-      justify-self: end;
-      font-size: 1.2rem;
     }
   }
 }
