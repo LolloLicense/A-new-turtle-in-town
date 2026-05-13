@@ -1,0 +1,32 @@
+[
+  {
+    "id": "leo",
+    "nickname": "Leo",
+    "role": "Leader",
+    "vibe": "Disciplined, loyal and slightly dramatic."
+  },
+  {
+    "id": "raph",
+    "nickname": "Raph",
+    "role": "Muscle",
+    "vibe": "Hot-headed, protective and always ready for a fight."
+  },
+  {
+    "id": "mikey",
+    "nickname": "Mikey",
+    "role": "Free spirit",
+    "vibe": "Pizza-powered chaos with golden retriever energy."
+  },
+  {
+    "id": "donnie",
+    "nickname": "Donnie",
+    "role": "Tech genius",
+    "vibe": "Brains, gadgets and sewer Wi-Fi troubleshooting."
+  },
+  {
+    "id": "arty",
+    "nickname": "Artie",
+    "role": "Twin blade tactician",
+    "vibe": "Fast, sharp and absolutely not here to blend in."
+  }
+]

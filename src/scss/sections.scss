@@ -42,14 +42,14 @@
 
   width: min(100%, 50rem);
   margin: 1rem auto 0;
-  font-family: Verdana, Geneva, Tahoma, sans-serif;
-  font-size: var.$fs-h5;
-  font-weight: 700;
-  text-transform: uppercase;
-  color: var.$clr-green;
 
   .ratingItemTitle {
     margin: 0;
+    font-family: Verdana, Geneva, Tahoma, sans-serif;
+    font-size: var.$fs-h5;
+    font-weight: 700;
+    text-transform: uppercase;
+    color: var.$clr-green;
   }
 
   .featuresRatings {
@@ -150,9 +150,10 @@
       flex-direction: column;
       gap: 0.25rem;
 
-      h5 {
+      .featuresInfoTitle {
         margin: 0;
-        font-size: 0.9rem;
+        font-size: 1rem;
+        font-weight: 800;
         color: var.$clr-green;
         font-family: Verdana, Geneva, Tahoma, sans-serif;
         text-transform: uppercase;
@@ -237,6 +238,25 @@
   fill: var.$clr-yellow;
 }
 
+.mapMarker {
+  cursor: pointer;
+  outline: none;
+}
+
+.mapMarkerHitbox {
+  fill: transparent;
+  stroke: transparent;
+  pointer-events: all;
+}
+
+.mapMarker:focus .mapMarkerHitbox,
+.mapMarker:focus-visible .mapMarkerHitbox {
+  stroke: var.$clr-yellow;
+  stroke-width: 4;
+}
+
+// ------------ Group section ---------------//
+
 .groupPhotoWrapper {
   position: relative;
   width: min(100%, 52rem);
@@ -268,7 +288,8 @@
   }
 
   .characterTag:hover,
-  .characterTag:focus-visible {
+  .characterTag:focus-visible,
+  .characterTag.isActive {
     background-color: var.$clr-yellow;
     color: var.$clr-dark;
   }
@@ -296,6 +317,58 @@
   .characterTagArtemisia {
     left: 50%;
     top: 78%;
+  }
+}
+
+.characterInfo {
+  width: min(100%, 30rem);
+  margin: 1.5rem auto 0;
+  padding: 1rem;
+  border: 2px solid var.$clr-green;
+  text-align: left;
+
+  .characterInfoTitle {
+    margin: 0 auto 1rem;
+    font-family: Verdana, Geneva, Tahoma, sans-serif;
+    text-transform: uppercase;
+    font-weight: 800;
+    color: var.$clr-light;
+    text-align: center;
+    font-size: clamp(1rem, 4vw, 1.2rem);
+    line-height: 1.15;
+  }
+
+  .characterInfoRow {
+    display: grid;
+    grid-template-columns: 6.5rem minmax(0, 1fr);
+    align-items: baseline;
+    gap: 0.75rem;
+    width: 100%;
+
+    margin: 0;
+    padding-block: 0.6rem;
+  }
+
+  .characterInfoLabel {
+    color: var.$clr-green;
+    text-transform: uppercase;
+    font-family: Verdana, Geneva, Tahoma, sans-serif;
+    font-weight: 800;
+    font-size: 1rem;
+  }
+
+  .characterInfoNickname,
+  .characterInfoRole,
+  .characterInfoVibe {
+    min-width: 0;
+    font-size: 1rem;
+    line-height: 1.15;
+    text-align: left;
+    color: var.$clr-light;
+  }
+
+  .characterInfoVibe {
+    max-width: none;
   }
 }
 
@@ -341,6 +414,20 @@
   .mapSection,
   .groupSection {
     margin-block: 4rem;
+  }
+}
+
+@media (min-width: 600px) {
+  .characterInfo {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+
+    .characterInfoRow {
+      grid-template-columns: 8rem minmax(16rem, 28rem);
+      gap: 2rem;
+      width: fit-content;
+    }
   }
 }
 

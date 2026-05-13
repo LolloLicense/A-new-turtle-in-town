@@ -13,6 +13,11 @@
       href="https://fonts.googleapis.com/css2?family=Permanent+Marker&display=swap"
       rel="stylesheet"
     />
+    <!-- Desc & Title -->
+    <meta
+      name="description"
+      content="A playful Teenage Mutant Ninja Turtles-inspired web experiment featuring Artemisia, AI-generated imagery, animated SVG graphics and an interactive sewer map."
+    />
     <title>A new turtle in town</title>
   </head>
   <body>
@@ -105,6 +110,7 @@
             alt="Artemisia, the fifth Teenage mutant ninja turtle member, leaps forward with two swords."
             width="600"
             height="400"
+            loading="lazy"
           />
         </figure>
         <svg
@@ -196,7 +202,7 @@
                   />
                 </svg>
               </span>
-              <h4 class="ratingItemTitle">Power</h4>
+              <p class="ratingItemTitle">Power</p>
             </div>
             <div
               class="ratingItemBars"
@@ -241,7 +247,7 @@
                   />
                 </svg>
               </span>
-              <h4 class="ratingItemTitle">Speed</h4>
+              <p class="ratingItemTitle">Speed</p>
             </div>
             <div
               class="ratingItemBars"
@@ -284,7 +290,7 @@
                   />
                 </svg>
               </span>
-              <h4 class="ratingItemTitle">Stealth</h4>
+              <p class="ratingItemTitle">Stealth</p>
             </div>
             <div
               class="ratingItemBars"
@@ -327,7 +333,7 @@
                   />
                 </svg>
               </span>
-              <h4 class="ratingItemTitle">Chaos</h4>
+              <p class="ratingItemTitle">Chaos</p>
             </div>
             <div
               class="ratingItemBars"
@@ -369,7 +375,7 @@
               />
             </svg>
             <div class="featuresInfoText">
-              <h5>Special move</h5>
+              <p class="featuresInfoTitle">Special move</p>
               <p>Sewer slash</p>
             </div>
           </div>
@@ -388,7 +394,7 @@
               />
             </svg>
             <div class="featuresInfoText">
-              <h5>Vibe</h5>
+              <p class="featuresInfoTitle">Vibe</p>
               <p>slightly too confident</p>
             </div>
           </div>
@@ -452,7 +458,7 @@
                 class="mapMarkerIcon"
                 href="#iconMapArrow"
                 x="-17.5"
-                y="-11"
+                y="-21"
                 width="35"
                 height="42"
               />
@@ -476,7 +482,7 @@
                 class="mapMarkerIcon"
                 href="#iconMapArrow"
                 x="-17.5"
-                y="-11"
+                y="-21"
                 width="35"
                 height="42"
               />
@@ -500,7 +506,7 @@
                 class="mapMarkerIcon"
                 href="#iconMapArrow"
                 x="-17.5"
-                y="-11"
+                y="-21"
                 width="35"
                 height="42"
               />
@@ -524,7 +530,7 @@
                 class="mapMarkerIcon"
                 href="#iconMapArrow"
                 x="-17.5"
-                y="-11"
+                y="-21"
                 width="35"
                 height="42"
                 transform="rotate(-90)"
@@ -549,7 +555,7 @@
                 class="mapMarkerIcon"
                 href="#iconMapArrow"
                 x="-17.5"
-                y="-11"
+                y="-21"
                 width="35"
                 height="42"
                 transform="rotate(90)"
@@ -574,7 +580,7 @@
                 class="mapMarkerIcon"
                 href="#iconMapArrow"
                 x="-17.5"
-                y="-11"
+                y="-21"
                 width="35"
                 height="42"
                 transform="rotate(180)"
@@ -850,7 +856,7 @@
       <!-- Group photo -->
       <section class="groupSection">
         <h3>Night patrol assembled</h3>
-        <p>Five masks. One mission. Zero chill.</p>
+        <p>Five masks - One mission - Zero chill</p>
 
         <div class="groupPhotoWrapper">
           <img
@@ -864,9 +870,7 @@
           <button
             class="characterTag characterTagLeo"
             type="button"
-            aria-label="Show Leonardo"
-            data-name="Leonardo"
-            data-text="Leader mode: activated."
+            data-character-id="leo"
           >
             Leonardo
           </button>
@@ -874,9 +878,7 @@
           <button
             class="characterTag characterTagRaph"
             type="button"
-            aria-label="Show Raphael"
-            data-name="Raphael"
-            data-text="Anger management pending."
+            data-character-id="raph"
           >
             Raphael
           </button>
@@ -884,9 +886,7 @@
           <button
             class="characterTag characterTagMikey"
             type="button"
-            aria-label="Show Michelangelo"
-            data-name="Michelangelo"
-            data-text="Pizza radar online."
+            data-character-id="mikey"
           >
             Michelangelo
           </button>
@@ -894,9 +894,7 @@
           <button
             class="characterTag characterTagDonnie"
             type="button"
-            aria-label="Show Donatello"
-            data-name="Donatello"
-            data-text="Running diagnostics in the sewer."
+            data-character-id="donnie"
           >
             Donatello
           </button>
@@ -904,13 +902,29 @@
           <button
             class="characterTag characterTagArtemisia"
             type="button"
-            aria-label="Show Artemisia"
-            data-name="Artemisia"
-            data-text="A new mask enters the city."
+            data-character-id="arty"
           >
             Artemisia
           </button>
         </div>
+        <article class="characterInfo" aria-live="polite">
+          <p class="characterInfoTitle">Click a tag to reveal squad intel</p>
+
+          <p class="characterInfoRow">
+            <span class="characterInfoLabel">Nickname:</span>
+            <span class="characterInfoNickname"></span>
+          </p>
+
+          <p class="characterInfoRow">
+            <span class="characterInfoLabel">Role:</span>
+            <span class="characterInfoRole"></span>
+          </p>
+
+          <p class="characterInfoRow">
+            <span class="characterInfoLabel">Vibe:</span>
+            <span class="characterInfoVibe"> </span>
+          </p>
+        </article>
       </section>
 
       <!-- Footer -->
