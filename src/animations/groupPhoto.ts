@@ -7,6 +7,18 @@ interface Character {
   vibe: string;
 }
 
+/**
+ * Connects the group photo name tags to character data from JSON.
+ *
+ * 1. Imports the character data.
+ * 2. Finds all clickable character name tags in the group photo.
+ * 3. Finds the output elements for nickname, role and vibe.
+ * 4. When a name tag is clicked: reads its `data-character-id`.
+ * 5. Finds the matching character in the JSON data.
+ * 6. Updates the character info panel with nickname, role and vibe.
+ * 7. Adds an active state to the selected name tag.
+ */
+
 export function initGroupPhotoInfo(): void {
   const characterData = characters as Character[];
   const characterTags =

@@ -1,5 +1,16 @@
 import { gsap } from "gsap";
 
+/**
+ * Animates the Artemisia SVG logo when it enters the viewport.
+ *
+ * 1. Finds the SVG logo and all letter paths.
+ * 2. Sets the letters to a hidden start state with opacity, blur, scale and red fill.
+ * 3. Waits until the logo becomes visible in the viewport.
+ * 4. When visible: reveals the letters with a staggered GSAP animation from the center.
+ * 5. Changes the letter fill from red to yellow as the letters snap into place.
+ * 6. When hidden again: resets the logo so the animation can replay.
+ */
+
 export function animateArtemisiaLogoOnScroll(): void {
   const logo = document.querySelector<SVGElement>(".artemisiaLogo");
   const letters = gsap.utils.toArray<SVGPathElement>(".artemisiaLetter");

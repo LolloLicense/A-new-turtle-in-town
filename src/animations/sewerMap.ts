@@ -1,3 +1,10 @@
+/**
+ * Adds interactive tooltips to the SVG sewer map.
+ *
+ * Markers show tooltip text on hover/focus and lock the tooltip on click,
+ * tap or keyboard activation. Tooltip content is read from `data-text`.
+ */
+
 export function initSewerMap(): void {
   const wrapper = document.querySelector<HTMLElement>(".mapWrapper");
   const markers = document.querySelectorAll<SVGGElement>(".mapMarker");
@@ -8,7 +15,6 @@ export function initSewerMap(): void {
     return;
   }
 
-  // These constants are now guaranteed to exist.
   const mapWrapper = wrapper;
   const mapTooltip = tooltip;
   const mapTooltipText = tooltipText;

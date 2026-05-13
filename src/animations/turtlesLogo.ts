@@ -2,6 +2,17 @@ import { gsap } from "gsap";
 
 type LetterPair = [string, string];
 
+/**
+ * Animates the Turtles SVG logo from the center outward.
+ *
+ * 1. Finds the middle T and keeps it visible from the start.
+ * 2. Groups the remaining letters into pairs on each side of the center.
+ * 3. Calculates how far each letter needs to move to start behind the middle T.
+ * 4. Places the letters behind the middle T with opacity set to 0.
+ * 5. Uses GSAP to slide each pair straight out on the x-axis into place.
+ * 6. Adds a small landing pop as the letters settle into their final positions.
+ */
+
 export function animateTurtlesLogo(): void {
   const centerLetter = document.querySelector<SVGPathElement>("#letterT2");
 

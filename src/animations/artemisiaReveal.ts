@@ -1,5 +1,16 @@
 import { gsap } from "gsap";
 
+/**
+ * Reveals the character image when it enters the viewport.
+ *
+ * 1. Finds the image with the `.imgReveal` class.
+ * 2. Sets the image to a small start state with scale and vertical offset.
+ * 3. Waits until the image becomes visible in the viewport.
+ * 4. When visible: scales the image up with a stepped reveal animation.
+ * 5. When the reveal is complete: starts a repeating heartbeat pulse.
+ * 6. When hidden again: stops the heartbeat and resets the image.
+ */
+
 export function animateImageRevealOnScroll(): void {
   const image = document.querySelector<HTMLImageElement>(".imgReveal");
 
