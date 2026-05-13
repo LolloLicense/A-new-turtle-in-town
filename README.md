@@ -2,7 +2,7 @@
 
 ![AI-generated Artemisia](./public/screenshots/artemisia.png)
 
-**Artemisia — The Fifth Turtle** is a visual web experiment created for the course *Grafiska verktyg för gränssnittsdesign*.
+This is a visual web experiment created for the course *Grafiska verktyg för gränssnittsdesign*.
 
 The project explores AI-generated imagery, SVG animation and interactive interface elements through a playful TMNT-inspired concept.
 
