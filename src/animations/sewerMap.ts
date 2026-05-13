@@ -35,13 +35,17 @@ export function initSewerMap(): void {
     mapTooltip.classList.remove("isVisible");
   }
 
+  let activeMarker: SVGGElement | null = null;
+
   markers.forEach((marker) => {
     marker.addEventListener("mouseenter", () => {
       showTooltip(marker);
     });
 
     marker.addEventListener("mouseleave", () => {
-      hideTooltip();
+      if (activeMarker !== marker) {
+        hideTooltip();
+      }
     });
 
     marker.addEventListener("focus", () => {
@@ -49,11 +53,28 @@ export function initSewerMap(): void {
     });
 
     marker.addEventListener("blur", () => {
-      hideTooltip();
+      if (activeMarker !== marker) {
+        hideTooltip();
+      }
     });
 
-    marker.addEventListener("click", () => {
+    marker.addEventListener("click", (event) => {
+      event.stopPropagation();
+      activeMarker = marker;
       showTooltip(marker);
     });
+
+    marker.addEventListener("keydown", (event) => {
+      if (event.key === "Enter" || event.key === " ") {
+        event.preventDefault();
+        activeMarker = marker;
+        showTooltip(marker);
+      }
+    });
+  });
+
+  document.addEventListener("click", () => {
+    activeMarker = null;
+    hideTooltip();
   });
 }

@@ -1,14 +1,38 @@
+/**
+ * Animates the character rating section when it enters the viewport.
+ *
+ * 1. Finds the ratings section.
+ * 2. Sets the initial state: empty bars and numbers at 0.
+ * 3. Waits until the section becomes visible in the viewport.
+ * 4. When visible: fills the rating bars and counts the numbers up.
+ * 5. When hidden again: resets the ratings so the animation can replay.
+ */
+
 export function animateRatingsOnScroll(): void {
   const ratingsSection =
     document.querySelector<HTMLElement>(".featuresRatings");
 
-  if (!ratingsSection) {
+  if (ratingsSection === null) {
     return;
   }
 
   const ratingItems = document.querySelectorAll<HTMLElement>(".ratingItem");
 
+  let barTimeouts: number[] = [];
+  let hasPlayed = false;
+
+  function clearBarTimeouts(): void {
+    barTimeouts.forEach((timeoutId) => {
+      window.clearTimeout(timeoutId);
+    });
+
+    barTimeouts = [];
+  }
+
   function resetRatings(): void {
+    clearBarTimeouts();
+    hasPlayed = false;
+
     ratingItems.forEach((item) => {
       const bars = item.querySelectorAll<HTMLElement>(".ratingItemBar");
       const number = item.querySelector<HTMLElement>(".ratingItemNumber");
@@ -17,7 +41,7 @@ export function animateRatingsOnScroll(): void {
         bar.classList.remove("is-filled");
       });
 
-      if (number) {
+      if (number !== null) {
         number.textContent = "0";
       }
     });
@@ -47,6 +71,13 @@ export function animateRatingsOnScroll(): void {
   }
 
   function playRatings(): void {
+    if (hasPlayed) {
+      return;
+    }
+
+    hasPlayed = true;
+    clearBarTimeouts();
+
     ratingItems.forEach((item) => {
       const rating = Number(item.dataset.rating);
       const bars = Array.from(
@@ -61,14 +92,16 @@ export function animateRatingsOnScroll(): void {
       const filledBars = Math.round((rating / 100) * bars.length);
 
       bars.forEach((bar, index) => {
-        window.setTimeout(() => {
+        const timeoutId = window.setTimeout(() => {
           if (index < filledBars) {
             bar.classList.add("is-filled");
           }
         }, index * 70);
+
+        barTimeouts.push(timeoutId);
       });
 
-      if (number) {
+      if (number !== null) {
         animateNumber(number, rating);
       }
     });
