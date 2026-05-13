@@ -4,20 +4,18 @@
 
 **Artemisia — The Fifth Turtle** is a visual web experiment created for the course *Grafiska verktyg för gränssnittsdesign*.
 
-The project is built around a fictional fifth Teenage Mutant Ninja Turtle member: **Artemisia**. The page combines AI-generated imagery, SVG graphics, outlined custom typography, GSAP animation and an interactive sewer map inspired by comic books, arcade UI and retro game character profiles.
-
+The project explores AI-generated imagery, SVG animation and interactive interface elements through a playful TMNT-inspired concept.
 
 **[View the live project](https://medieinstitutet.github.io/fed25d-grafiska-verktyg-individuell-LolloLicense/)**
 
-
 ## About the concept
 
-The idea was to create a playful character reveal page where Artemisia is introduced as a fictional fifth turtle member. The visual direction is inspired by sewer maps, arcade-style character stats, comic book energy and slightly chaotic retro UI.
+The idea was to create a character reveal page for Artemisia, a fictional fifth turtle member. Instead of building a traditional landing page, I wanted the site to feel more like a small character dossier with arcade-style stats, an interactive sewer map and a clickable night patrol group photo.
 
 The page includes:
 
 - a character reveal section
-- animated SVG logotypes
+- animated SVG logos
 - rating bars with animated values
 - an interactive sewer map with scalable SVG markers
 - AI-generated imagery used for visual worldbuilding
@@ -28,9 +26,7 @@ The page includes:
 
 ![AI-generated night patrol image](./src/assets/images/turtlesGroupPhoto.jpg)
 
-This project includes several DALL·E-generated images, including the character reveal, the sewer map background and the night patrol group image.
-
-The images were used as concept assets to support the visual direction and worldbuilding of the page.
+The imagery throughout the project was generated with DALL·E and used as concept assets to support the visual direction and worldbuilding of the page.
 
 ---
 
@@ -39,6 +35,8 @@ The images were used as concept assets to support the visual direction and world
 ![Turtles title animation](./public/screenshots/turtlesTitleAnimation.gif)
 
 The project includes several SVG elements created and edited as scalable vector graphics.
+
+The SVG logo text was converted to outlines so the custom typography keeps its appearance even if the font is not installed on the visitor’s device.
 
 The SVG animation was created with GSAP. Individual SVG paths are targeted in TypeScript and animated on scroll, making the logotype feel more connected to the character reveal.
 
@@ -56,6 +54,7 @@ Each marker uses:
 The map tooltips can be triggered by hover, click/tap and keyboard interaction.
 
 ---
+
 ## Built with
 
 ![HTML5](https://img.shields.io/badge/HTML5-E34F26?style=for-the-badge&logo=html5&logoColor=white)
@@ -65,6 +64,7 @@ The map tooltips can be triggered by hover, click/tap and keyboard interaction.
 ![GSAP](https://img.shields.io/badge/GSAP-88CE02?style=for-the-badge&logo=greensock&logoColor=white)
 
 ---
+
 ## Tools
 
 ![DALL·E](https://img.shields.io/badge/DALL·E-AI%20Image%20Generation-111111?style=for-the-badge&logo=openai&logoColor=white)
@@ -86,3 +86,5 @@ This project focused on combining design tools and frontend techniques, especial
 - placing interactive SVG markers over an image using a shared `viewBox`
 
 ---
+
+![Thank you and goodbye](/public/screenshots/bye.png)
