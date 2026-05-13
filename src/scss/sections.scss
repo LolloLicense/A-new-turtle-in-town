@@ -176,7 +176,7 @@
 
 .mapSection,
 .groupSection {
-  margin-block: 6rem;
+  margin-block: 5rem;
   display: flex;
   flex-direction: column;
   align-items: center;
@@ -239,7 +239,6 @@
 }
 
 .mapMarker {
-  cursor: pointer;
   outline: none;
 }
 
@@ -322,21 +321,9 @@
 
 .characterInfo {
   width: min(100%, 30rem);
-  margin: 1.5rem auto 0;
+  margin: 2rem auto 0;
   padding: 1rem;
   border: 2px solid var.$clr-green;
-  text-align: left;
-
-  .characterInfoTitle {
-    margin: 0 auto 1rem;
-    font-family: Verdana, Geneva, Tahoma, sans-serif;
-    text-transform: uppercase;
-    font-weight: 800;
-    color: var.$clr-light;
-    text-align: center;
-    font-size: clamp(1rem, 4vw, 1.2rem);
-    line-height: 1.15;
-  }
 
   .characterInfoRow {
     display: grid;
@@ -427,6 +414,10 @@
       grid-template-columns: 8rem minmax(16rem, 28rem);
       gap: 2rem;
       width: fit-content;
+    }
+
+    .characterInfoLabel {
+      text-align: left;
     }
   }
 }
