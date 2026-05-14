@@ -75,6 +75,14 @@ The map tooltips can be triggered by hover, click/tap and keyboard interaction.
 
 ---
 
+## Validation and quality checks
+
+The HTML was checked with the W3C Markup Validation Service, and the CSS was validated with the W3C CSS validator.
+
+The project was also reviewed with Lighthouse and Firefox Accessibility tools to catch issues related to semantics, headings, focus states and accessibility.
+
+---
+
 ## What I practiced
 
 This project focused on combining design tools and frontend techniques, especially:
