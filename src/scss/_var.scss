@@ -24,39 +24,4 @@ $fs-h3: clamp(2rem, 7vw, 8rem);
 $fs-h4: clamp(1.2rem, 3vw, 2.2rem);
 $fs-h5: clamp(1.5rem, 3vw, 2rem);
 $fs-h6: clamp(1.25rem, 2vw, 1.5rem);
-$fs-p: clamp(2rem, 5vw, 3rem);
-
-h1 {
-  font-size: $fs-h1;
-}
-
-h2 {
-  font-size: $fs-h2;
-  font-family: $font-body;
-}
-
-h3 {
-  font-size: $fs-h3;
-  font-family: $font-titles;
-  color: $clr-yellow;
-  margin: 0;
-}
-
-h4 {
-  font-size: $fs-h4;
-}
-
-h5 {
-  font-size: $fs-h5;
-}
-
-h6 {
-  font-size: $fs-h6;
-  font-family: $font-body;
-}
-
-p {
-  font-family: $font-body;
-  color: $clr-light;
-  font-size: clamp(1rem, 5vw, 3rem);
-}
+$fs-p: clamp(1rem, 2.5vw, 1.5rem);

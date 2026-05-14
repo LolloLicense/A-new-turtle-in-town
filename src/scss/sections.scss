@@ -1,4 +1,4 @@
-@use "/src/scss/var";
+@use "./var";
 
 //----- Hero -----//
 
@@ -224,10 +224,6 @@
   text-transform: uppercase;
 
   transition: opacity 0.15s ease;
-
-  &.isVisible {
-    opacity: 1;
-  }
 
   &.isVisible {
     opacity: 1;

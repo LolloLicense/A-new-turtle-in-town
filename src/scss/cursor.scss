@@ -1,4 +1,4 @@
-@use "/src/scss/var";
+@use "./var";
 
 // -----------CURSOR ---------------//
 
@@ -32,7 +32,8 @@
   button,
   input,
   textarea,
-  select [role="button"] {
+  select,
+  [role="button"] {
     cursor: none !important;
   }
 }
